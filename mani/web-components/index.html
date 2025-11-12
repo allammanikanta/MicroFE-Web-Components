@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Web Componentt Example</title>
+        <style>
+            h3 {
+                color: purple
+            }
+        </style>
+    </head>
+    <body>
+        <h3>Web Components</h3>
+
+        <user-card name="Mani Allam" avatar="https://i.pravatar.cc/150?u=fake@pravatar.com">
+            <div>Random content 1</div>
+            <div slot="email">mansi@amsn.com</div>
+            <div slot="phone">123-123-1232</div>
+        </user-card>
+        <user-card name="Mani Allam 2" avatar="https://i.pravatar.cc/150?u=fake@pravatar.com">
+            <div>Random content 2</div>
+            <div slot="email">mansi@amsn.com</div>
+            <div slot="phone">123-123-1232</div>
+        </user-card>
+        <user-card-lit></user-card-lit>
+        <script src="userCard.js"></script>
+        <script type="module" src="userCardLit.js"></script>
+    </body>
+</html>

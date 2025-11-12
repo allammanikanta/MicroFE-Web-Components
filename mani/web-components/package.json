@@ -1,0 +1,15 @@
+{
+  "name": "micro-frontends-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "npm install && cd container && npm install && cd ../product-list && npm install && cd ../shopping-cart && npm install",
+    "start:container": "cd container && npm start",
+    "start:product-list": "cd product-list && npm start",
+    "start:shopping-cart": "cd shopping-cart && npm start",
+    "start:all": "concurrently \"npm run start:container\" \"npm run start:product-list\" \"npm run start:shopping-cart\"",
+    "dev": "npm run start:all"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
